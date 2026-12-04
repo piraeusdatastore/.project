@@ -37,7 +37,7 @@ package_managers:
 
 security:
   policy:
-    path: "https://github.com/piraeusdatastore/.project/blob/main/SECURITY.md"
+    path: "https://github.com/piraeusdatastore/.github/blob/main/SECURITY.md"
   contact:
     advisory_url: "https://github.com/piraeusdatastore/piraeus-operator/security/advisories/new"
 
